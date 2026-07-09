@@ -1,0 +1,72 @@
+[
+    {
+        "id": 101,
+        "name": "Alice Johnson",
+        "department": "AI",
+        "salary": 95000.0,
+        "experience": 4
+    },
+    {
+        "id": 102,
+        "name": "Rohan Sharma",
+        "department": "Backend",
+        "salary": 78000.0,
+        "experience": 3
+    },
+    {
+        "id": 103,
+        "name": "Priya Patel",
+        "department": "Frontend",
+        "salary": 72000.0,
+        "experience": 2
+    },
+    {
+        "id": 104,
+        "name": "Anjali Mehta",
+        "department": "AI",
+        "salary": 110000.0,
+        "experience": 6
+    },
+    {
+        "id": 105,
+        "name": "Sameer Khan",
+        "department": "QA",
+        "salary": 68000.0,
+        "experience": 3
+    },
+    {
+        "id": 106,
+        "name": "Neha Verma",
+        "department": "Backend",
+        "salary": 84000.0,
+        "experience": 5
+    },
+    {
+        "id": 107,
+        "name": "Arjun Singh",
+        "department": "DevOps",
+        "salary": 99000.0,
+        "experience": 7
+    },
+    {
+        "id": 108,
+        "name": "Sneha Gupta",
+        "department": "HR",
+        "salary": 62000.0,
+        "experience": 2
+    },
+    {
+        "id": 109,
+        "name": "Karan Malhotra",
+        "department": "Data Science",
+        "salary": 125000.0,
+        "experience": 8
+    },
+    {
+        "id": 110,
+        "name": "Meera Iyer",
+        "department": "AI",
+        "salary": 102000.0,
+        "experience": 5
+    }
+]
